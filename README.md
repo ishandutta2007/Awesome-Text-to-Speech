@@ -188,6 +188,7 @@ Stay updated with the latest breakthroughs and discussions in the TTS community.
 -   **[TTS Arena by Artificial Analysis](https://artificialanalysis.ai/models/speech):** The definitive community leaderboard for blind-testing the naturalness of modern TTS models.
 -   **[[D] Why Flow Matching is replacing traditional Diffusion in TTS](https://www.reddit.com/r/MachineLearning/):** Technical deep-dive into the "straightening" of ODE paths for faster, higher-quality audio generation.
 -   **[An Automated Failure-Mode QA Framework for Neural Text-to-Speech Systems](https://doi.org/10.5281/zenodo.20757553):** A production case study introducing automated failure-mode detection for TTS output, with [ttsproof](https://github.com/Mormolykos/ttsproof) as its open-source implementation.
+-   **[Speech evaluation by native speakers](https://expertdataforai.com/speech/speech-evaluation-by-native-speakers/):** Who the listeners were in four published listening tests of speech quality, three of synthesized speech and one crowdsourced ITU-T P.808 test: how many took part, how many ratings each sample got, and pay as the papers state it.
 
 ### Exemplary Code Samples & Project Demos 💻
 
