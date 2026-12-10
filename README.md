@@ -89,6 +89,7 @@ Leading platforms offering robust, scalable, and high-quality Text-to-Speech API
 | **Rime Labs** | Rime | Ultra-fast expressive voice API built specifically for interactive conversational AI applications. | **Free** ($5 credit) / PAYG | **$29.5M** (Total Raised) | [Rime](https://rime.ai/) |
 | **Smallest.ai (Waves)** | Smallest.ai | Lightning-fast TTS API with sub-100ms latency designed for real-time conversational agents and voice bots. | **Free** (10k chars/mo) / PAYG ($0.08/1k chars) | **$21M+** (Total Raised) | [Smallest.ai](https://smallest.ai/) |
 | **Lovo.ai (Genny)** | LOVO | Next-gen AI voice generator with 500+ voices in 100+ languages and granular pitch/emphasis controls. | **Free** (14-day Pro trial) / $29 | **$20M** (Estimated) | [Lovo.ai](https://lovo.ai/) |
+| **AGI One Realtime** | AGI One | Speech-to-speech API for real-time voice agents, compatible with the OpenAI Realtime protocol (WebSocket and WebRTC); three models (Pro, Core with 30 voices in 11 languages, Go). | No monthly fee; prepaid PAYG from $0.01/min, billed per second | Undisclosed | [AGI One Realtime](https://realtime.agioneos.com) |
 
 ### 🏗️ Open-Source Text-to-Speech Libraries & Local-First Projects
 
