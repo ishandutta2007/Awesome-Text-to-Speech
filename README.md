@@ -252,6 +252,7 @@ Practical guides and interactive notebooks for experimenting with Text-to-Speech
 
 -   https://github.com/tugstugi/dl-colab-notebooks
 -   [Brainiall TTS MCP server and OpenAPI examples](https://github.com/fasuizu-br/brainiall-tts-mcp) — hosted neural TTS integration with 54 voices across nine languages, including Brazilian Portuguese.
+-   [ElevenLabs Brazilian Portuguese voice examples](https://github.com/Pushh00/elevenlabs-ptbr-voice) — copy-paste cURL, Python, Node, MCP and n8n snippets for a pt-BR ElevenLabs voice, with audio tags tested on Eleven v4.
 -   [F5-TTS Interactive Gradio WebUI](https://github.com/SWivid/F5-TTS) — Multi-speaker zero-shot voice cloning playground.
 -   [GPT-SoVITS WebUI & Colab Notebook](https://github.com/RVC-Boss/GPT-SoVITS) — One-click training and web interface for zero-shot and few-shot voice cloning.
 -   [Kokoro-TTS Hugging Face Space](https://huggingface.co/spaces/hexgrad/Kokoro-TTS) — Live interactive playground for testing Kokoro-82M studio voices.
