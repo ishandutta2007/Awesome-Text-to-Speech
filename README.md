@@ -32,12 +32,12 @@ Welcome to the most comprehensive, meticulously curated, and continuously update
 
 - [Why Text-to-Speech?](#-why-explore-text-to-speech)
 - [Current Trends (2026)](#-current-state-of-text-to-speech-2026-update)
-- [Commercial & Cloud Platforms](#-cloud-based--commercial-ai-voice-generation-platforms)
-- [Open-Source Libraries](#-open-source-text-to-speech-libraries--projects)
+- [Commercial & Cloud Platforms](#%EF%B8%8F-cloud-based--commercial-ai-voice-generation-platforms)
+- [Open-Source Libraries](#%EF%B8%8F-open-source-text-to-speech-libraries--local-first-projects)
 - [Independent CPU Benchmarks](#-independent-cpu-benchmarks--reproducible-measurements)
-- [Advanced Voice Cloning](#-advanced-voice-cloning--neural-voice-synthesis-)
-- [Research & Community](#-notable-research-papers--community-discussions-)
-- [FAQ & Use Cases](#-frequently-asked-questions--seo-insights)
+- [Advanced Voice Cloning](#advanced-voice-cloning--neural-voice-synthesis-)
+- [Research & Community](#notable-research-papers--community-discussions-)
+- [FAQ & Use Cases](#-frequently-asked-questions-faq--seo-insights)
 
 ---
 
