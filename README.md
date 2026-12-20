@@ -89,6 +89,7 @@ Leading platforms offering robust, scalable, and high-quality Text-to-Speech API
 | **Rime Labs** | Rime | Ultra-fast expressive voice API built specifically for interactive conversational AI applications. | **Free** ($5 credit) / PAYG | **$29.5M** (Total Raised) | [Rime](https://rime.ai/) |
 | **Smallest.ai (Waves)** | Smallest.ai | Lightning-fast TTS API with sub-100ms latency designed for real-time conversational agents and voice bots. | **Free** (10k chars/mo) / PAYG ($0.08/1k chars) | **$21M+** (Total Raised) | [Smallest.ai](https://smallest.ai/) |
 | **Lovo.ai (Genny)** | LOVO | Next-gen AI voice generator with 500+ voices in 100+ languages and granular pitch/emphasis controls. | **Free** (14-day Pro trial) / $29 | **$20M** (Estimated) | [Lovo.ai](https://lovo.ai/) |
+| **VideoTranslator.org** | VideoTranslator | AI video subtitle translation and multilingual AI voice dubbing for videos up to 120 minutes (31 languages), with online bilingual subtitle editing, SRT/VTT export, and burned-in/soft MP4 rendering. | **Free** (100 signup credits, 2-min preview) / PAYG from $2 | **<$1M** (Indie) | [VideoTranslator.org](https://videotranslator.org/ai-video-dubbing) |
 
 ### 🏗️ Open-Source Text-to-Speech Libraries & Local-First Projects
 
