@@ -89,6 +89,7 @@ Leading platforms offering robust, scalable, and high-quality Text-to-Speech API
 | **Rime Labs** | Rime | Ultra-fast expressive voice API built specifically for interactive conversational AI applications. | **Free** ($5 credit) / PAYG | **$29.5M** (Total Raised) | [Rime](https://rime.ai/) |
 | **Smallest.ai (Waves)** | Smallest.ai | Lightning-fast TTS API with sub-100ms latency designed for real-time conversational agents and voice bots. | **Free** (10k chars/mo) / PAYG ($0.08/1k chars) | **$21M+** (Total Raised) | [Smallest.ai](https://smallest.ai/) |
 | **Lovo.ai (Genny)** | LOVO | Next-gen AI voice generator with 500+ voices in 100+ languages and granular pitch/emphasis controls. | **Free** (14-day Pro trial) / $29 | **$20M** (Estimated) | [Lovo.ai](https://lovo.ai/) |
+| **Timbre Reads** | Timbre | Free text-to-speech reader in a desktop browser for pasted text, PDF, EPUB, Word and web articles, with word-by-word highlighting; the voice runs on your own computer, so files are not uploaded. | **Free** (10 voices, no account) / $7.99 | Indie | [Timbre Reads](https://timbrereads.com/read-aloud) |
 
 ### 🏗️ Open-Source Text-to-Speech Libraries & Local-First Projects
 
