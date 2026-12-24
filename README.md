@@ -277,6 +277,7 @@ Visual demonstrations of advanced Text-to-Speech and voice cloning in action.
 Broader projects and research efforts that contribute to the Text-to-Speech ecosystem.
 
 -   https://github.com/tensorflow/magenta
+-   [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) — Source-audited MIT/CC0 catalog of 16 public speech, ASR, diarization, full-duplex, and voice-agent benchmarks with a 9-axis rubric, CLI filter, and Zenodo archive ([DOI 10.5281/zenodo.25570051](https://doi.org/10.5281/zenodo.25570051)).
 
 ## Arxiv Sanity Preserver - Key Papers in Speech Synthesis 📄
 
