@@ -89,6 +89,7 @@ Leading platforms offering robust, scalable, and high-quality Text-to-Speech API
 | **Rime Labs** | Rime | Ultra-fast expressive voice API built specifically for interactive conversational AI applications. | **Free** ($5 credit) / PAYG | **$29.5M** (Total Raised) | [Rime](https://rime.ai/) |
 | **Smallest.ai (Waves)** | Smallest.ai | Lightning-fast TTS API with sub-100ms latency designed for real-time conversational agents and voice bots. | **Free** (10k chars/mo) / PAYG ($0.08/1k chars) | **$21M+** (Total Raised) | [Smallest.ai](https://smallest.ai/) |
 | **Lovo.ai (Genny)** | LOVO | Next-gen AI voice generator with 500+ voices in 100+ languages and granular pitch/emphasis controls. | **Free** (14-day Pro trial) / $29 | **$20M** (Estimated) | [Lovo.ai](https://lovo.ai/) |
+| **Freedom Speech** | Freedom AI Labs | Kazakh and Russian TTS with 15 voices, voice cloning from up to 20 seconds of audio, voice design, WebSocket streaming; OpenAI SDK compatible. | No subscription, pay per use (10 KZT per 1,000 characters) | Not public | [Freedom Speech](https://freedomspeech.kz/en/kazakh-text-to-speech-api) |
 
 ### 🏗️ Open-Source Text-to-Speech Libraries & Local-First Projects
 
